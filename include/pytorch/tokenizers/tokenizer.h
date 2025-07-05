@@ -56,6 +56,10 @@ class Tokenizer {
     return eos_tok_;
   }
 
+  bool is_loaded() const {
+    return initialized_;
+  }
+
  protected:
   bool initialized_ = false;
   int32_t vocab_size_ = 0;
